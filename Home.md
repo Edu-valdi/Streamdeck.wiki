@@ -1,5 +1,7 @@
 # Streamdeck Táctil 
 
+# Home
+
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMC0xMS0yMiAwMDo1MzozNS4w)
 
 ### Introducción 
@@ -10,11 +12,74 @@ Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrón
 
 Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP32** con conectividad **Bluetooth** y una pantalla **TFT táctil**. Permitirá la configuración de botones macro personalizados para facilitar tareas en el ordenador.
 
-## Características Principales
-- Basado en ESP32
+![ESP32](https://upload.wikimedia.org/wikipedia/commons/e/e4/ESP32-WROOM-32_module_on_ESP32-DevKitC_board.jpg)
+
+## Introducción
+
+### ¿Qué es este proyecto?
+Un dispositivo programable que permite automatizar funciones en el ordenador mediante botones táctiles.
+
+### ¿Para qué sirve?
+Ideal para streamers, creadores de contenido y usuarios que requieren accesos directos configurables.
+
+### Componentes principales
+- ESP32
 - Pantalla TFT táctil de 3.5 pulgadas
 - Conectividad Bluetooth
-- Configuración de botones macro
 
-## Enlace al Instructable
-Para más detalles, puedes consultar la guía original en [Instructables](https://www.instructables.com/A-Bluetooth-ESP32-TFT-Touch-Macro-Keypad/).
+![Pantalla TFT](https://upload.wikimedia.org/wikipedia/commons/5/57/Adafruit-2.8-TFT-Touch-Shield-V2.jpg)
+
+## Materiales y Hardware
+
+### Lista de componentes
+- ESP32
+- Pantalla TFT táctil 3.5”
+- Fuente de alimentación
+- Resistencias y cables
+- PCB (opcional)
+
+### Esquemáticos y diagramas de conexión
+_(Por agregar)_
+
+## Instalación del Software
+
+### Cómo instalar el código en el ESP32
+1. Descargar e instalar **Arduino IDE**.
+2. Agregar soporte para **ESP32** en el gestor de tarjetas.
+3. Cargar el código en el ESP32.
+
+### Bibliotecas necesarias
+- Adafruit GFX
+- Adafruit TFTLCD
+- BluetoothSerial
+
+### Enlace al código fuente
+[Repositorio en GitHub](https://github.com/tu-repo)
+
+## Uso y Configuración
+
+### Cómo emparejar el Bluetooth
+1. Encender el dispositivo.
+2. Buscar el nombre en dispositivos Bluetooth.
+3. Conectar y probar.
+
+### Cómo programar las teclas macro
+1. Acceder al software de configuración.
+2. Asignar funciones a cada botón.
+3. Guardar y probar.
+
+## Solución de Problemas
+
+### Errores comunes y cómo solucionarlos
+- **No se conecta el Bluetooth** → Reiniciar el dispositivo y verificar compatibilidad.
+- **Pantalla no responde** → Verificar conexiones y soldaduras.
+
+## Mejoras y Personalización
+
+### Ideas para modificar el código
+- Agregar más botones virtuales.
+- Implementar nuevos efectos visuales en la pantalla.
+
+### Agregar más funciones
+- Compatibilidad con teclas multimedia.
+- Integración con APIs externas.
