@@ -22,7 +22,7 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 ## Componentes principales
 
 - **ESP32_WROOM** - [Amazon](https://www.amazon.com/Espressif-ESP32-DevKitC-VE-Development-Board/dp/B087TNPQCV?keywords=esp32%2Bdevkitc&qid=1663419404&sr=8-4&linkCode=sl1&tag=dustinwatts-20&linkId=a327b89681f8809ef0add665b971fd1a&language=en_US&ref_=as_li_ss_tl&th=1)
-- **Pantalla TFT táctil de 3.5 pulgadas** - [Amazon](https://www.amazon.com/Fafeicy-Display-Peripheral-Interface-ILI9488/dp/B08CN6M9VC?&linkCode=sl1&tag=dustinwatts-20&linkId=ecef8f4fe4bf790a96cec93de30ac51c&language=en_US&ref_=as_li_ss_tl)
+- **Pantalla TFT táctil de 3.5 pulgadas con el controlador de pantalla ILI9488 y tactil XPT2046 ** - [Amazon](https://www.amazon.com/Fafeicy-Display-Peripheral-Interface-ILI9488/dp/B08CN6M9VC?&linkCode=sl1&tag=dustinwatts-20&linkId=ecef8f4fe4bf790a96cec93de30ac51c&language=en_US&ref_=as_li_ss_tl)
 
 ## Materiales y Hardware
 
@@ -54,6 +54,8 @@ Además, puedes utilizar el archivo **"taktil"** en Proteus 8 para visualizar, m
   ![Esquema 2](https://content.instructables.com/F5U/M0D7/KJ2UUSVT/F5UM0D7KJ2UUSVT.png)
 
 ## Instalación de las bibliotecas IDE de Arduino (solo si decides hacerlo de forma manual)
+
+![Instalación de bibliotecas](https://content.instructables.com/FVC/E674/KHDEY0QK/FVCE674KHDEY0QK.png?auto=webp&frame=1&width=1024&fit=bounds&md=MjAyMC0xMS0xMSAxMTo0ODo0Ni4w)
 
 
 1. Descargar e instalar **Arduino IDE**.
@@ -205,7 +207,7 @@ Para iniciar el configurador. Toque el botón inferior derecho, vaya a la págin
 ![Instalador Web 4](https://content.instructables.com/F2Q/VT6S/L252G6N4/F2QVT6SL252G6N4.png?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMi0wNC0xOSAwMjoyOTowNS4w)
 
 
-A continuación, hay dos opciones. Puede instalar todo el software manualmente (pasos 5 a 8). O utilice el nuevo (a partir del 18 de abril de 2022) instalador web de FreeTouchDeck. Recomiendo el instalador web, ya que le ahorrará tiempo y habrá menos posibilidades de que cometa un error.
+Recomiendo el instalador web, ya que le ahorrará tiempo y habrá menos posibilidades de que cometa un error.
 
 Para que el instalador web funcione, deberá usar Chrome, Opera o Edge como navegador.
 
@@ -221,6 +223,6 @@ Un mensaje le indica la versión que está a punto de instalarse y que todos los
 Haga clic en "Instalar".
 Tenga en cuenta que en algún momento puede parecer que la instalación se "cuelga". En realidad no, el porcentaje no se actualizará, pero el dispositivo realmente se está programando. ¡Así que no hay nada de qué preocuparse!
 
-Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck se le recibe con una pantalla de calibración
+Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck se le recibe con una pantalla de calibración 
 
 
