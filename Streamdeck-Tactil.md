@@ -1,12 +1,15 @@
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg)
 
-# 🔵 Descripción del Proyecto
+#  Descripción del Proyecto
 
 Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP32** con conectividad **Bluetooth** y una pantalla **TFT táctil**. Permitirá la configuración de botones macro personalizados para facilitar tareas en el ordenador.
 
-## 🔵 Introducción
+##  Introducción
 
 Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Streamdeck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas. Si han leído el título, sabrán que este apartado hablará de cómo crear la versión táctil, la cual se puede hacer de 2 maneras: de forma manual y de forma automática. Si decides hacerlo de forma automática, que es más fácil, lee el tutorial a partir del apartado "Forma Automática". Pero si eres un friki de la programación, puedes hacerlo de forma manual, lo cual da más posibilidades a la hora de modificar el programa a tu gusto. Sin más que decir, primero hablaré de la forma manual.
+
+
+### 🔵 CARGAR EL SOFTWARE MANUALMENTE
 
 ## ¿Qué es este proyecto?
 
@@ -189,46 +192,35 @@ Ahora puedes personalizar tu FreeTouchDeck. FreeTouchDeck aloja un sitio web en 
 Para iniciar el configurador. Toque el botón inferior derecho, vaya a la página "Configuración" y luego toque el botón "WiFi" en la parte superior izquierda. Una vez que se haya iniciado el configurador, puede abrir un navegador web e ir a freetouchdeck.local.
 
 
+### 🔵 CARGAR EL SOFTWARE AUTOMATICAMENTE
+
+### Usar el instalador web para instalar el firmware
+
+![Instalador Web 1](https://content.instructables.com/FNB/7MDO/L252G6N6/FNB7MDOL252G6N6.png?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMi0wNC0xOSAwMjoyOToxMi4w)
+
+![Instalador Web 2](https://content.instructables.com/FUN/3FRK/L252G6T4/FUN3FRKL252G6T4.png?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMi0wNC0xOSAwMjozNTo1NS4w)
+
+![Instalador Web 3](https://content.instructables.com/F8G/RAG6/L252G6N5/F8GRAG6L252G6N5.png?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMi0wNC0xOSAwMjoyOTowNy4w)
+
+![Instalador Web 4](https://content.instructables.com/F2Q/VT6S/L252G6N4/F2QVT6SL252G6N4.png?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMi0wNC0xOSAwMjoyOTowNS4w)
 
 
+A continuación, hay dos opciones. Puede instalar todo el software manualmente (pasos 5 a 8). O utilice el nuevo (a partir del 18 de abril de 2022) instalador web de FreeTouchDeck. Recomiendo el instalador web, ya que le ahorrará tiempo y habrá menos posibilidades de que cometa un error.
+
+Para que el instalador web funcione, deberá usar Chrome, Opera o Edge como navegador.
+
+Ir a https://dustinwatts.github.io/install-freetouchdeck/
+Seleccione la opción "ESP32 DevKitC"
+Haga clic en "Conectar"
+Aparecerá una ventana emergente que indica que install.freetouchdeck.com desea conectarse a un puerto serie. Conecte su FreetouchDeck recién hecho. Ahora aparece un nuevo puerto en la lista.
+
+Seleccione este puerto y haga clic en "Conectar"
+Después de que se conecte, haga clic en "Instalar FreeTouchDeck".
+Un mensaje le indica la versión que está a punto de instalarse y que todos los datos se borrarán antes de que comience la nueva instalación. Esto está bien, de todos modos no hay nada importante en nuestro dispositivo.
+
+Haga clic en "Instalar".
+Tenga en cuenta que en algún momento puede parecer que la instalación se "cuelga". En realidad no, el porcentaje no se actualizará, pero el dispositivo realmente se está programando. ¡Así que no hay nada de qué preocuparse!
+
+Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck se le recibe con una pantalla de calibración
 
 
-
-
-
-## Enlace al código fuente
-
-[Repositorio en GitHub](https://github.com/tu-repo)
-
-## Uso y Configuración
-
-### Cómo emparejar el Bluetooth
-
-1. Encender el dispositivo.
-2. Buscar el nombre en dispositivos Bluetooth.
-3. Conectar y probar.
-
-### Cómo programar las teclas macro
-
-1. Acceder al software de configuración.
-2. Asignar funciones a cada botón.
-3. Guardar y probar.
-
-## Solución de Problemas
-
-### Errores comunes y cómo solucionarlos
-
-- **No se conecta el Bluetooth** → Reiniciar el dispositivo y verificar compatibilidad.
-- **Pantalla no responde** → Verificar conexiones y soldaduras.
-
-## Mejoras y Personalización
-
-### Ideas para modificar el código
-
-- Agregar más botones virtuales.
-- Implementar nuevos efectos visuales en la pantalla.
-
-### Agregar más funciones
-
-- Compatibilidad con teclas multimedia.
-- Integración con APIs externas.
