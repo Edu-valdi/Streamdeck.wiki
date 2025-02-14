@@ -2,17 +2,17 @@
 
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMC0xMS0yMiAwMDo1MzozNS4w)
 
-### *Introducción 
+### * Introducción 
 
 Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Stream Deck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas.
 
-## Descripción del Proyecto
+## * Descripción del Proyecto
 
 Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP32** con conectividad **Bluetooth** y una pantalla **TFT táctil**. Permitirá la configuración de botones macro personalizados para facilitar tareas en el ordenador.
 
 ![ESP32](https://upload.wikimedia.org/wikipedia/commons/e/e4/ESP32-WROOM-32_module_on_ESP32-DevKitC_board.jpg)
 
-## Introducción
+## * Introducción
 
 ### ¿Qué es este proyecto?
 Un dispositivo programable que permite automatizar funciones en el ordenador mediante botones táctiles.
