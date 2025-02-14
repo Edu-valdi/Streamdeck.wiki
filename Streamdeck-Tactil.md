@@ -5,7 +5,7 @@
 
 Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP32** con conectividad **Bluetooth** y una pantalla **TFT táctil**. Permitirá la configuración de botones macro personalizados para facilitar tareas en el ordenador.
 
-![ESP32](https://upload.wikimedia.org/wikipedia/commons/e/e4/ESP32-WROOM-32_module_on_ESP32-DevKitC_board.jpg)
+
 
 ## 🔵Introducción
 
@@ -21,10 +21,9 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 
 - ESP32_WROOM - [Amazon](https://www.amazon.com/Espressif-ESP32-DevKitC-VE-Development-Board/dp/B087TNPQCV?keywords=esp32%2Bdevkitc&qid=1663419404&sr=8-4&linkCode=sl1&tag=dustinwatts-20&linkId=a327b89681f8809ef0add665b971fd1a&language=en_US&ref_=as_li_ss_tl&th=1)
 
-- Pantalla TFT táctil de 3.5 pulgadas
+- Pantalla TFT táctil de 3.5 pulgadas - [Amazon](https://www.amazon.com/Fafeicy-Display-Peripheral-Interface-ILI9488/dp/B08CN6M9VC?&linkCode=sl1&tag=dustinwatts-20&linkId=ecef8f4fe4bf790a96cec93de30ac51c&language=en_US&ref_=as_li_ss_tl)
 
 
-![Pantalla TFT](https://upload.wikimedia.org/wikipedia/commons/5/57/Adafruit-2.8-TFT-Touch-Shield-V2.jpg)
 
 ## Materiales y Hardware
 
@@ -35,7 +34,8 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 - cables de Arduino 
 - Protoboard
 
-- PCB (opcional) 
+- PCB (opcional) - [PCB Dustin Watts](https://github.com/DustinWatts/ESP32_TFT_Combiner)
+
 
 
 
