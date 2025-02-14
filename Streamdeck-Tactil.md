@@ -1,7 +1,5 @@
 # Streamdeck Táctil 
 
-# Home
-
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMC0xMS0yMiAwMDo1MzozNS4w)
 
 ### ºIntroducción 
