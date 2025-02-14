@@ -1,18 +1,16 @@
 
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMC0xMS0yMiAwMDo1MzozNS4w)
 
-### 🔵Introducción 
-
-Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Stream Deck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas.
-
 ## 🔵Descripción del Proyecto
 
 Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP32** con conectividad **Bluetooth** y una pantalla **TFT táctil**. Permitirá la configuración de botones macro personalizados para facilitar tareas en el ordenador.
 
 ![ESP32](https://upload.wikimedia.org/wikipedia/commons/e/e4/ESP32-WROOM-32_module_on_ESP32-DevKitC_board.jpg)
 
-## Introducción
+## 🔵Introducción
 
+Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Streamdeck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas, si han leído el titulo sabrán que este apartado hablara de como crear la versión táctil la cual se puede hacer de 2 maneras ; de forma manual y de forma automática , si decides hacerlo de forma automática que es mas fácil lee el tutorial a partir del apartado "Forma Automática" pero si Heres un friki de la programación puedes hacerlo de la forma manual la cual da mas posibilidades a la hora de modificar el programa a vuestro gusto , sin mas que decir primero hablare de la forma manual.
+ 
 ### ¿Qué es este proyecto?
 Un dispositivo programable que permite automatizar funciones en el ordenador mediante botones táctiles.
 
@@ -20,9 +18,9 @@ Un dispositivo programable que permite automatizar funciones en el ordenador med
 Ideal para streamers, creadores de contenido y usuarios que requieren accesos directos configurables.
 
 ### Componentes principales
-- ESP32
+- ESP32_WROOM
 - Pantalla TFT táctil de 3.5 pulgadas
-- Conectividad Bluetooth
+
 
 ![Pantalla TFT](https://upload.wikimedia.org/wikipedia/commons/5/57/Adafruit-2.8-TFT-Touch-Shield-V2.jpg)
 
@@ -31,9 +29,13 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 ### Lista de componentes
 - ESP32
 - Pantalla TFT táctil 3.5”
-- Fuente de alimentación
-- Resistencias y cables
-- PCB (opcional)
+- Cacle micro USB a USB A
+- cables de Arduino 
+- Protoboard
+
+- PCB (opcional) 
+
+
 
 ### Esquemáticos y diagramas de conexión
 _(Por agregar)_
