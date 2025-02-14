@@ -18,7 +18,9 @@ Un dispositivo programable que permite automatizar funciones en el ordenador med
 Ideal para streamers, creadores de contenido y usuarios que requieren accesos directos configurables.
 
 ### Componentes principales
-- ESP32_WROOM
+
+- ESP32_WROOM - [Amazon](https://www.amazon.com/Espressif-ESP32-DevKitC-VE-Development-Board/dp/B087TNPQCV?keywords=esp32%2Bdevkitc&qid=1663419404&sr=8-4&linkCode=sl1&tag=dustinwatts-20&linkId=a327b89681f8809ef0add665b971fd1a&language=en_US&ref_=as_li_ss_tl&th=1)
+
 - Pantalla TFT táctil de 3.5 pulgadas
 
 
