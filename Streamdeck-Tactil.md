@@ -2,7 +2,7 @@
 
 ![Stream Deck](https://content.instructables.com/F4A/XSQK/KHRPDI3V/F4AXSQKKHRPDI3V.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=MjAyMC0xMS0yMiAwMDo1MzozNS4w)
 
-### ·Introducción 
+### *Introducción 
 
 Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Stream Deck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas.
 
