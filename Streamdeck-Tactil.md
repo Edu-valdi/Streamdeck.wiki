@@ -229,6 +229,8 @@ Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck 
 
 - Si vas a empezar el proyecto haciendo las conexiones con la ayuda de la Protoboard ten en cuenta que puede dar fallos de mala conexión por lo que si al arrancar el programa la pantalla esta en blanco o apagada es muy probable que sea fallos de conexión , revisa las conexiones y a de ser posible usa solo cables "hembra - hembra" o suelda los componentes a una placa que esta en el apartado "Material y Componentes" o descarga y modifica el archivo de proteus "Taktil" con la placa que diseñamos para este proyecto (puedes modificarlo a gusto y generar los Gerber dentro del propio proteus) en  para conectar directamente la ESP32 a la pantalla TFT.
 
-_ Si vas a cargar el software desde "fretouch deck web installer" es muy importante que la pantalla tenga el controlador de pantalla ILI9488 y táctil XPT2046 , de ser diferentes puede o no funcionar el táctil o no verse nada por la pantalla.
+- Si vas a cargar el software desde "fretouch deck web installer" es muy importante que la pantalla tenga el controlador de pantalla ILI9488 y táctil XPT2046 , de ser diferentes puede o no funcionar el táctil o no verse nada por la pantalla.
 
-- 
+- Si vas a cargar el proyecto de forma manual asegúrate de actualizar las librerias antes de cargar el software , no hacerlo puede dar fallos de compilación o funcionamiento.
+
+- Para instalar la herramienta del paso "Descargue FreeTouchDeck.ino y cárguelo en el ESP32" usa una version de arduino ide mas antigua como la 1.8.16 ya que las versiones mas recientes no son compatibles con esta herramienta.
