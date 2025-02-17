@@ -6,7 +6,7 @@ Este proyecto tiene como objetivo desarrollar un **Stream Deck** basado en **ESP
 
 ##  Introducción
 
-Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Streamdeck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas. Si han leído el título, sabrán que este apartado hablará de cómo crear la versión táctil, la cual se puede hacer de 2 maneras: de forma manual y de forma automática. Si decides hacerlo de forma automática, que es más fácil, lee el tutorial a partir del apartado "Forma Automática". Pero si eres un friki de la programación, puedes hacerlo de forma manual, lo cual da más posibilidades a la hora de modificar el programa a tu gusto. Sin más que decir, primero hablaré de la forma manual.
+Estamos acabando nuestro segundo año de la FP superior "Mantenimiento Electrónico" y nos han encargado como proyecto final crear 2 prototipos de Streamdeck. Uno funciona con botones y el otro funciona con una pantalla TFT táctil de 3.5 pulgadas. Si han leído el título, sabrán que este apartado hablará de cómo crear la versión táctil, la cual se puede hacer de 2 maneras: de forma manual y de forma automática. Si decides hacerlo de forma automática, que es más fácil, lee el tutorial a partir del apartado "Forma Automática". Pero si eres un friki de la programación, puedes hacerlo de forma manual, lo cual da más posibilidades a la hora de modificar el programa a tu gusto pero también da la posibilidad de que se generen errores al cargar el programa. Sin más que decir, primero hablaré de la forma manual.
 
 
 ### 🔵 CARGAR EL SOFTWARE MANUALMENTE
@@ -29,7 +29,7 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 ### Lista de componentes
 
 - ESP32
-- Pantalla TFT táctil 3.5”
+- Pantalla TFT táctil 3.5” (Asegúrate que sea táctil) 
 - Cable micro USB a USB A
 - Cables de Arduino
 - Protoboard
@@ -191,7 +191,7 @@ Una vez que se carga la pantalla de inicio, también se inicia BLE. Ahora puede 
 
 Ahora puedes personalizar tu FreeTouchDeck. FreeTouchDeck aloja un sitio web en el propio ESP32 donde se pueden configurar los menús y los botones que tiene cada menú. También puede personalizar los colores y cargar sus propios logotipos.
 
-Para iniciar el configurador. Toque el botón inferior derecho, vaya a la página "Configuración" y luego toque el botón "WiFi" en la parte superior izquierda. Una vez que se haya iniciado el configurador, puede abrir un navegador web e ir a freetouchdeck.local.
+Para iniciar el configurador. Toque el botón inferior derecho, vaya a la página "Configuración" y luego toque el botón "Wifi" en la parte superior izquierda. Una vez que se haya iniciado el configurador, conéctese a la red "wifi" que crea el ESP32 llamada "Freetouchdeck" desde aquí abre el navegador    web y escribe la url = freetouchdeck.local , para configurar. 
 
 
 ### 🔵 CARGAR EL SOFTWARE AUTOMATICAMENTE
@@ -223,6 +223,12 @@ Un mensaje le indica la versión que está a punto de instalarse y que todos los
 Haga clic en "Instalar".
 Tenga en cuenta que en algún momento puede parecer que la instalación se "cuelga". En realidad no, el porcentaje no se actualizará, pero el dispositivo realmente se está programando. ¡Así que no hay nada de qué preocuparse!
 
-Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck se le recibe con una pantalla de calibración 
+Después de un tiempo, la instalación estará terminada. Y en su FreeTouchDeck se le recibe con una pantalla de calibración (Vuelve al paso del "Primer arranque" y continua con la configuración del equipo desde ahi.
 
+### Corrección de errores y consejos
 
+- Si vas a empezar el proyecto haciendo las conexiones con la ayuda de la Protoboard ten en cuenta que puede dar fallos de mala conexión por lo que si al arrancar el programa la pantalla esta en blanco o apagada es muy probable que sea fallos de conexión , revisa las conexiones y a de ser posible usa solo cables "hembra - hembra" o suelda los componentes a una placa que esta en el apartado "Material y Componentes" o descarga y modifica el archivo de proteus "Taktil" con la placa que diseñamos para este proyecto (puedes modificarlo a gusto y generar los Gerber dentro del propio proteus) en  para conectar directamente la ESP32 a la pantalla TFT.
+
+_ Si vas a cargar el software desde "fretouch deck web installer" es muy importante que la pantalla tenga el controlador de pantalla ILI9488 y táctil XPT2046 , de ser diferentes puede o no funcionar el táctil o no verse nada por la pantalla.
+
+- 
