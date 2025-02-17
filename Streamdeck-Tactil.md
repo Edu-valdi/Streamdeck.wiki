@@ -29,8 +29,8 @@ Ideal para streamers, creadores de contenido y usuarios que requieren accesos di
 ### Lista de componentes
 
 - ESP32
-- Pantalla TFT táctil 3.5” (Asegúrate que sea táctil) 
-- Cable micro USB a USB A
+- Pantalla TFT táctil 3.5” (Asegúrate que sea táctil y tenga controlador de pantalla ILI9488 y táctil XPT2046) (los controladores de pantalla solo son importantes si cargas el software de forma automática ya que de esta forma no se puede editar el software y este esta diseñado para funcionar con cierto material , si lo haces de forma manual puedes descargar y editar las liberas correspondientes a las características de tu pantalla. 
+- Cable micro USB a USB 
 - Cables de Arduino
 - Protoboard
 - PCB (opcional) - [PCB Dustin Watts Gerber](https://github.com/DustinWatts/ESP32_TFT_Combiner)
